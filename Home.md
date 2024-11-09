@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chaitanya Chaudhari - Resume</title>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0e0e0e;
+            color: #f5f5f5;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #1a1a1a;
+            padding: 30px 20px;
+            text-align: center;
+            color: #03a9f4;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin: 0;
+            color: #ffffff;
+        }
+
+        header p {
+            margin: 10px 0;
+            font-size: 16px;
+            color: #cccccc;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 20px;
+        }
+
+        .contact-info ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            font-size: 14px;
+        }
+
+        .contact-info li {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .contact-info li i {
+            color: #03a9f4;
+        }
+
+        .contact-info a {
+            color: #03a9f4;
+            text-decoration: none;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            margin: 20px;
+            gap: 20px;
+        }
+
+        .left-column,
+        .right-column {
+            background-color: #1a1a1a;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .left-column {
+            margin-bottom: 20px;
+        }
+
+        .left-column,
+        .right-column {
+            width: 100%;
+        }
+
+        h2 {
+            border-bottom: 2px solid #03a9f4;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+
+        .experience-item,
+        .education-item,
+        .project-item,
+        .skills-item,
+        .certification-item {
+            margin-bottom: 20px;
+        }
+
+        .experience-item h3,
+        .education-item h3 {
+            margin: 0;
+            font-size: 18px;
+            color: #03a9f4;
+        }
+
+        .experience-item p,
+        .education-item p,
+        .project-item p {
+            margin: 5px 0;
+            color: #cccccc;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        ul li {
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #1a1a1a;
+            margin-top: 20px;
+            font-size: 14px;
+            color: #cccccc;
+        }
+
+        @media (min-width: 600px) {
+            .container {
+                flex-direction: row;
+                gap: 20px;
+            }
+
+            .left-column,
+            .right-column {
+                flex: 1;
+                min-width: 300px;
+            }
+
+            header h1 {
+                font-size: 42px;
+            }
+
+            header p {
+                font-size: 18px;
+            }
+
+            .contact-info ul {
+                flex-direction: row;
+                gap: 15px;
+                font-size: 16px;
+            }
+
+            h2 {
+                font-size: 28px;
+            }
+
+            .experience-item h3,
+            .education-item h3 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Chaitanya Chaudhari</h1>
+        <p>AI, Data Science, and Machine Learning Enthusiast committed to driving innovation and delivering impactful solutions.</p>
+        <div class="contact-info">
+            <ul>
+                <li><i class="fas fa-phone-alt"></i>7028352298</li>
+                <li><i class="fas fa-envelope"></i> <a href="mailto:chaudharichaitanya09@gmail.com">chaudharichaitanya09@gmail.com</a></li>
+                <li><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in//" target="_blank">LinkedIn</a></li>
+                <li><i class="fab fa-github"></i> <a href="https://github.com/chaitanya172003" target="_blank">GitHub</a></li>
+            </ul>
+        </div>
+    </header>
+
+            <section id="education">
+                <h2>Education</h2>
+
+                <div class="education-item">
+                    <h3>B-Tech Artificial Intelligence and Machine Learning</h3>
+                    <p><strong>SVKM's NMIMS Shirpur-campus</strong></p>
+                    <p>CGPA: 3.00</p>
+                </div>
+                
+            </section>
+        </div>
+
+        <div class="right-column">
+            <section id="projects">
+                <h2>Projects</h2>
+                <div class="project-item">
+                    <h3><strong>Random Maze Generation and Pathfinder</strong></h3>
+                    <p>Created a Random Maze Generation and Pathfinder in Python utilizing using reinforcement learning to find path in maze.</p>
+                <!--<p><a href="https://satyajeet1718.github.io/Portfolio/movie_recommendation.html" target="_blank">Link</a></p>-->
+                </div>
+                <div class="project-item">
+                    <h3><strong>Compherensive file comparision using NLP Techniques</strong></h3>
+                    <p>Python-based tool developed using NLTK designed to efficiently summarize text in multiple languages, including English, Marathi, and Mixed-Language (English, Marathi, and Hindi) with multiple reduction modes.</p>
+                   <!-- <p><a href="https://satyajeet1718.github.io/Portfolio/Multi-language_text_summerizer.html" target="_blank">Link</a></p>-->
+                </div>
+            </section>
+
+            <section id="skills">
+                <h2>Skills</h2>
+                <ul>
+                    <li>Python Programming</li>
+                    <li>Data Structures and Algorithms (DSA)</li>
+                    <li>Database: MySQL</li>
+                    <li>Data Science and Data analytics : numpy,pandas,Matplotlib,seaborn,Scikit-learn</li>
+                </ul>
+            </section>
+
+            <section id="languages">
+                <h2>Languages</h2>
+                <ul>
+                    <li>Proficient in English, Hindi, Marathi</li>
+                </ul>
+            </section>
+        </div>
+    </div>
+
+    <footer>
+        <p>©2024 Chaitanya Chaudhari. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
