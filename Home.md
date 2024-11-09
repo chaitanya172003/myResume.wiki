@@ -180,7 +180,7 @@
         <p>AI, Data Science, and Machine Learning Enthusiast committed to driving innovation and delivering impactful solutions.</p>
         <div class="contact-info">
             <ul>
-                <li><i class="fas fa-phone-alt"></i>9284534228</li>
+                <li><i class="fas fa-phone-alt"></i>7028352298</li>
                 <li><i class="fas fa-envelope"></i> <a href="mailto:chaudharichaitanya09@gmail.com">chaudharichaitanya09@gmail.com</a></li>
                 <li><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in//" target="_blank">LinkedIn</a></li>
                 <li><i class="fab fa-github"></i> <a href="https://github.com/chaitanya172003" target="_blank">GitHub</a></li>
@@ -188,7 +188,6 @@
         </div>
     </header>
         <div class="left-column">
-
             <section id="education">
                 <h2>Education</h2>
 
