@@ -187,7 +187,8 @@
             </ul>
         </div>
     </header>
-        <div class="left-column">
+        <div class="container">
+          <div class="left-column">
             <section id="education">
                 <h2>Education</h2>
 
@@ -198,6 +199,7 @@
                 </div>
                 
             </section>
+          </div>
         </div>
 
         <div class="right-column">
